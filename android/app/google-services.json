@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1036896779210",
+    "project_id": "sawicare-e55c1",
+    "storage_bucket": "sawicare-e55c1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1036896779210:android:9ef14968d0596f71116d33",
+        "android_client_info": {
+          "package_name": "com.example.app_defect_vegetable"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1036896779210-evlsgj22a4ehf1ml1sp4dqij7sl8j2j5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.app_defect_vegetable",
+            "certificate_hash": "12c2a4cd82e4e05124627ddd373495dd40b32e85"
+          }
+        },
+        {
+          "client_id": "1036896779210-ilhqnirbv26hr4jphkcbbcg57u98n56j.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrpFau28Qa3QMQsl4akvOAEzSRvspJUTQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1036896779210-ilhqnirbv26hr4jphkcbbcg57u98n56j.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
